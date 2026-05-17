@@ -7,4 +7,4 @@ A basic calculator made with C#
 2. Is Dividable to 0 check
 
 ### Result:
-![[Pasted image 20260517185328.png]]
+<img width="569" height="209" alt="image" src="https://github.com/user-attachments/assets/d975ac1b-3d63-4e45-a3f3-2a8a6e939d5c" />
